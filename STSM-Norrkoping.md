@@ -18,7 +18,7 @@ We first identified a to-do list for this week
 1. Prepare presentation for WG1&2 meeting in the Netherlands
 1. Operationally implement the algorithm on BALTRAD server
 
-### Monday 13-10-2015
+### Tuesday 13-10-2015
 Discussion Anders Henja:
 1. need to change vol2bird code such that it no longer uses global objects to contain the data
 
