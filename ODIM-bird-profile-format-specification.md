@@ -1,5 +1,7 @@
 ## Specification of bird profile output in ODIM HDF5 format.
 
+The vol2bird output format follows the [ODIM_H5 version 2.2](wiki/OPERA2014-O4-ODIM-H5-v2.2.pdf) format specification. 
+
 ```
 /Conventions			"ODIM_H5/V2_2"	[String]	#Conventions
 /what								#Group
