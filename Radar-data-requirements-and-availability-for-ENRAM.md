@@ -12,7 +12,7 @@ For data to be available in BALTRAD, several conditions need to be met:
 1. A country should send both reflectivity and radial velocity data to the [OPERA](http://www.eumetnet.eu/opera) data centre, which is called [ODYSSEY](http://www.eumetnet.eu/odyssey-opera-data-centre). While many countries are sending reflectivity data, radial velocities are still unavailable for many countries.
 2. ODYSSEY should forward these data to the BALTRAD datahub. It is standard policy to do so, but in practice data is not yet forwarded correctly for some radars/countries. 
 3. Currently BALTRAD and ODYSSEY store data at a 15 minute interval, higher resolution data is not yet available.
-4. Countries should have accepted the memorandum of understanding (MoU) between OPERA and ENRAM. The MoU is still under consideration by EUMETNET, and no final decision is expected before November 2015.
+4. Countries should have accepted the memorandum of understanding (MoU) between OPERA and ENRAM. The MoU is still under consideration by [EUMETNET](http://www.eumetnet.eu/), and no final agreement is expected before November 2015.
 
 In the figures and table below you can assess what is the current status of the data delivery to OPERA and BALTRAD
 
