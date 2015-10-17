@@ -22,33 +22,34 @@ The availability of radial velocity data at ODYSSEE:
 
 As of October 2015, the following countries deliver data at BALTRAD for which we can extract bird information:
 
-|country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird complient|
-|:-------|:---------:|:----------:|:---------------:|:---------------:|:-----------------:|
-|Austria	| | | | | |
-|Belgium	| | | | | |
-|Croatia	| | | | | |
-|Cyprus		| | | | | |
-|Czech rep.	| | | | | |
-|Denmark	| | | | | |
-|Estonia	| | | | | |
-|Finland	| | | | | |
-|France		| | | | | |
-|Germany	| | | | | |
-|Greece		| | | | | |
-|Hungary	| | | | | |
-|Iceland	| | | | | |
-|Ireland	| | | | | |
-|Latvia 	| | | | | |
-|Luxembourg	| | | | | |
-|Malta  	| | | | | |
-|Netherlands	| | | | | |
-|Norway		| | | | | |
-|Poland		| | | | | |
-|Portugal	| | | | | |
-|Serbia		| | | | | |
-|Slovakia	| | | | | |
-|Slovenia	| | | | | |
-|Spain		| | | | | |
-|Sweden		| | | | | |
-|Switzerland	| | | | | |
-|UK		| | | | | |
+|country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird complient| vol2bird tested|
+|:-------|:---------:|:----------:|:---------------:|:---------------:|:-----------------:|:--------------:|
+|Austria	|  |  | | | | |
+|Belgium	|x |x | | | | |
+|Bulgaria	|  |  | | | | |
+|Croatia	|x |x | | | | |
+|Cyprus		|x |x | | | | |
+|Czech rep.	|x |x |- | | | |
+|Denmark	|x |x | | | | |
+|Estonia	|x |x | | | | |
+|Finland	|x |x | | | | |
+|France		|x |x |x | | | |
+|Germany	|x |x | | | | |
+|Greece		|  |  | | | | |
+|Hungary	|x |  | | | | |
+|Iceland	|  |  | | | | |
+|Ireland	|x |x | | | | |
+|Latvia 	|x |  | | | | |
+|Luxembourg	|x |x | | | | |
+|Malta  	|x |x | | | | |
+|Netherlands	|x |x |x | | | |
+|Norway		|x |x | | | | |
+|Poland		|x |x | | | | |
+|Portugal	|x |  | | | | |
+|Serbia		|x |  | | | | |
+|Slovakia	|x |  | | | | |
+|Slovenia	|x |x | | | | |
+|Spain		|x |  | | | | |
+|Sweden		|x |x | | | | |
+|Switzerland	|x |  | | | | |
+|UK		|x |x | | | | |
