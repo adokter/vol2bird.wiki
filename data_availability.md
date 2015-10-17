@@ -22,34 +22,35 @@ The availability of radial velocity data at ODYSSEE:
 
 As of October 2015, the following countries deliver data at BALTRAD for which we can extract bird information:
 
-|country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird complient| vol2bird tested|
-|:-------|:---------:|:----------:|:---------------:|:---------------:|:-----------------:|:--------------:|
-|Austria	|  |  | | | | |
-|Belgium	|X |X | | | | |
-|Bulgaria	|  |  | | | | |
-|Croatia	|X |X | | | | |
-|Cyprus		|X |X | | | | |
-|Czech rep.	|X |X |- | | | |
-|Denmark	|X |X | | | | |
-|Estonia	|X |X | | | | |
-|Finland	|X |X | | | | |
-|France		|X |X |X | | | |
-|Germany	|X |X | | | | |
-|Greece		|  |  | | | | |
-|Hungary	|X |  | | | | |
-|Iceland	|  |  | | | | |
-|Ireland	|X |X | | | | |
-|Latvia 	|X |  | | | | |
-|LuXembourg	|X |X | | | | |
-|Malta  	|X |X | | | | |
-|Netherlands	|X |X |X | | | |
-|Norway		|X |X | | | | |
-|Poland		|X |X | | | | |
-|Portugal	|X |  | | | | |
-|Serbia		|X |  | | | | |
-|Slovakia	|X |  | | | | |
-|Slovenia	|X |X | | | | |
-|Spain		|X |  | | | | |
-|Sweden		|X |X | | | | |
-|Switzerland	|X |  | | | | |
-|UK		|X |X | | | | |
+|country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird test passed | all OK         | 
+|:-------|:---------:|:----------:|:---------------:|:---------------:|:--------------------:|:--------------:|
+|Austria	|- |- |X |- | |- |
+|Belgium	|X |X |X |- |X |- |
+|Bulgaria	|- |- |? |- | |- |
+|Croatia	|X |X |- |X | |- |
+|Cyprus		|X |X |? |- | |- |
+|Czech rep.	|X |X |- |- | |- |
+|Denmark	|X |X |X |X | |X |
+|Estonia	|X |X |X |X | |X |
+|Finland	|X |X |X |X | |X |
+|France		|X |X |X |X |X |X |
+|Germany	|X |X |X |- | |- |
+|Greece		|- |- |- |- | |- |
+|Hungary	|X |- |? |- | |- |
+|Iceland	|- |- |? |- | |- |
+|Ireland	|X |X |X |- | |- |
+|Latvia 	|X |- |? |- | |- |
+|Luxembourg	|X |X |? |- | |- |
+|Malta  	|X |X |? |- | |- |
+|Netherlands	|X |X |X |- |X |- |
+|Norway		|X |X |X |- | |- |
+|Poland		|X |X |? |- | |- |
+|Portugal	|X |- |? |- | |- |
+|Romania 	|X |X |X |- | |- |
+|Serbia		|X |- |? |- | |- |
+|Slovakia	|X |- |- |X | |- |
+|Slovenia	|X |X |X |- | |- |
+|Spain		|X |- |X |- | |- |
+|Sweden		|X |X |X |X |X |X |
+|Switzerland	|X |- |X |- | |- |
+|UK		|X |X |X |X |X |X |
