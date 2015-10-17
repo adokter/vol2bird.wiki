@@ -22,12 +22,6 @@ We first identified a to-do list for this week
 Discussion Anders Henja:
 1. need to change vol2bird code such that it no longer uses global objects to contain the data
 
-To install RAVE as a stand-alone library:
-
-```
-git clone git://git.baltrad.eu/rave.git
-git clone git://git.baltrad.eu/hlhdf.git
-
 ./setup --prefix=/opt/baltrad --subsystems=STANDALONE_RAVE
 port install numpy-27
 ```
