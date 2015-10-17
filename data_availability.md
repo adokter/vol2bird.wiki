@@ -14,12 +14,13 @@ For the radar data of a specific country to be available within BALTRAD, several
 3. ODYSSEE should forward these data to the BALTRAD datahub. It is standard policy to do so, but in practice data is not yet forwarded correctly for some radars/countries. 
 2. Currently BALTRAD and ODYSSEE store data at a 15 minute interval, higher resolution data is not yet available.
 
-The availability of reflectivity data at ODYSSEE:
+####The availability of reflectivity data at ODYSSEE:
 ![reflectivity availability October 2015](dbz_availability201510.png)
 
-The availability of radial velocity data at ODYSSEE:
+####The availability of radial velocity data at ODYSSEE:
 ![reflectivity availability October 2015](vrad_availability201510.png)
 
+####Country status Oct 2015
 As of October 2015, the following countries deliver data at BALTRAD for which we can extract bird information:
 
 |country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird tested      | all OK         | 
