@@ -25,31 +25,31 @@ As of October 2015, the following countries deliver data at BALTRAD for which we
 |country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird complient| vol2bird tested|
 |:-------|:---------:|:----------:|:---------------:|:---------------:|:-----------------:|:--------------:|
 |Austria	|  |  | | | | |
-|Belgium	|x |x | | | | |
+|Belgium	|X |X | | | | |
 |Bulgaria	|  |  | | | | |
-|Croatia	|x |x | | | | |
-|Cyprus		|x |x | | | | |
-|Czech rep.	|x |x |- | | | |
-|Denmark	|x |x | | | | |
-|Estonia	|x |x | | | | |
-|Finland	|x |x | | | | |
-|France		|x |x |x | | | |
-|Germany	|x |x | | | | |
+|Croatia	|X |X | | | | |
+|Cyprus		|X |X | | | | |
+|Czech rep.	|X |X |- | | | |
+|Denmark	|X |X | | | | |
+|Estonia	|X |X | | | | |
+|Finland	|X |X | | | | |
+|France		|X |X |X | | | |
+|Germany	|X |X | | | | |
 |Greece		|  |  | | | | |
-|Hungary	|x |  | | | | |
+|Hungary	|X |  | | | | |
 |Iceland	|  |  | | | | |
-|Ireland	|x |x | | | | |
-|Latvia 	|x |  | | | | |
-|Luxembourg	|x |x | | | | |
-|Malta  	|x |x | | | | |
-|Netherlands	|x |x |x | | | |
-|Norway		|x |x | | | | |
-|Poland		|x |x | | | | |
-|Portugal	|x |  | | | | |
-|Serbia		|x |  | | | | |
-|Slovakia	|x |  | | | | |
-|Slovenia	|x |x | | | | |
-|Spain		|x |  | | | | |
-|Sweden		|x |x | | | | |
-|Switzerland	|x |  | | | | |
-|UK		|x |x | | | | |
+|Ireland	|X |X | | | | |
+|Latvia 	|X |  | | | | |
+|LuXembourg	|X |X | | | | |
+|Malta  	|X |X | | | | |
+|Netherlands	|X |X |X | | | |
+|Norway		|X |X | | | | |
+|Poland		|X |X | | | | |
+|Portugal	|X |  | | | | |
+|Serbia		|X |  | | | | |
+|Slovakia	|X |  | | | | |
+|Slovenia	|X |X | | | | |
+|Spain		|X |  | | | | |
+|Sweden		|X |X | | | | |
+|Switzerland	|X |  | | | | |
+|UK		|X |X | | | | |
