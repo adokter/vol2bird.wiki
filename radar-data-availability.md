@@ -6,14 +6,17 @@
 3. The volume data needs to contain both reflectivity and radial velocity quantities.
 4. The quality of the radial velocity should be sufficient. This means that radial velocities are too heavily folded (which occurs when data is collected at pulse repetition frequencies that produces [velocity ambiguity](https://en.wikipedia.org/wiki/Frequency_ambiguity_resolution) / a low Nyquist velocity. 
 
-### data availability
+### radar data availability for ENRAM
 The vol2bird program is currently installed in the development environment of the [BALTRAD](http://baltrad.eu/) datahub. **Only for radar data available at BALTRAD we can easily extract bird migration information.**
 
 For data to be available in BALTRAD, several conditions need to be met:
 
-1. A country should send both reflectivity and radial velocity data to the OPERA datahub, which is called ODYSSEE. While many countries are sending reflectivity data, radial velocities are still unavailable for many countries.
-2. ODYSSEE should forward these data to the BALTRAD datahub. It is standard policy to do so, but in practice data is not yet forwarded correctly for some radars/countries. 
+1. A country should send both reflectivity and radial velocity data to the [OPERA](http://www.eumetnet.eu/opera) data centre, which is called [ODYSSEY](http://www.eumetnet.eu/odyssey-opera-data-centre). While many countries are sending reflectivity data, radial velocities are still unavailable for many countries.
+2. ODYSSEY should forward these data to the BALTRAD datahub. It is standard policy to do so, but in practice data is not yet forwarded correctly for some radars/countries. 
 3. Currently BALTRAD and ODYSSEE store data at a 15 minute interval, higher resolution data is not yet available.
+4. Countries should have accepted the memorandum of understanding (MoU) between OPERA and ENRAM. The MoU is still under consideration by EUMETNET, and no final decision is expected before November 2015.
+
+In the figures and table below you can assess what is the current status of the data delivery to OPERA and BALTRAD
 
 ####The availability of reflectivity data at ODYSSEE:
 ![reflectivity availability October 2015](dbz_availability201510.png)
