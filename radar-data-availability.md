@@ -7,9 +7,9 @@
 4. The quality of the radial velocity should be sufficient. This means that radial velocities are too heavily folded (which occurs when data is collected at pulse repetition frequencies that produces [velocity ambiguity](https://en.wikipedia.org/wiki/Frequency_ambiguity_resolution) / a low Nyquist velocity. 
 
 ### data availability
-The vol2bird program is currently installed in the development environment of the [BALTRAD](http://baltrad.eu/) datahub.
+The vol2bird program is currently installed in the development environment of the [BALTRAD](http://baltrad.eu/) datahub. *Only for radar data available at BALTRAD we can easily extract bird migration information.*
 
-For the radar data of a specific country to be available within BALTRAD, several conditions need to be met:
+For data to be available in BALTRAD, several conditions need to be met:
 
 1. A country should send both reflectivity and radial velocity data to the OPERA datahub, which is called ODYSSEE. While many countries are sending reflectivity data, radial velocities are still unavailable for many countries.
 2. ODYSSEE should forward these data to the BALTRAD datahub. It is standard policy to do so, but in practice data is not yet forwarded correctly for some radars/countries. 
