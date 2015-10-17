@@ -22,7 +22,7 @@ The availability of radial velocity data at ODYSSEE:
 
 As of October 2015, the following countries deliver data at BALTRAD for which we can extract bird information:
 
-|country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird test passed | all OK         | 
+|country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird tested      | all OK         | 
 |:-------|:---------:|:----------:|:---------------:|:---------------:|:--------------------:|:--------------:|
 |Austria	|- |- |X |- | |- |
 |Belgium	|X |X |X |- |X |- |
