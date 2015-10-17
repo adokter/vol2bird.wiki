@@ -10,9 +10,10 @@
 The vol2bird program is currently installed in the development environment of the BALTRAD datahub.
 
 For the radar data of a specific country to be available within BALTRAD, several conditions need to be met:
+
 1. A country should send both reflectivity and radial velocity data to the OPERA datahub, which is called ODYSSEE. While many countries are sending reflectivity data, radial velocities are still unavailable for many countries.
-3. ODYSSEE should forward these data to the BALTRAD datahub. It is standard policy to do so, but in practice data is not yet forwarded correctly for some radars/countries. 
-2. Currently BALTRAD and ODYSSEE store data at a 15 minute interval, higher resolution data is not yet available.
+2. ODYSSEE should forward these data to the BALTRAD datahub. It is standard policy to do so, but in practice data is not yet forwarded correctly for some radars/countries. 
+3. Currently BALTRAD and ODYSSEE store data at a 15 minute interval, higher resolution data is not yet available.
 
 ####The availability of reflectivity data at ODYSSEE:
 ![reflectivity availability October 2015](dbz_availability201510.png)
