@@ -7,7 +7,7 @@
 4. The quality of the radial velocity should be sufficient. This means that radial velocities are too heavily folded (which occurs when data is collected at pulse repetition frequencies that produces [velocity ambiguity](https://en.wikipedia.org/wiki/Frequency_ambiguity_resolution) / a low Nyquist velocity. 
 
 ### data availability
-The vol2bird program is currently installed in the development environment of the BALTRAD datahub.
+The vol2bird program is currently installed in the development environment of the [BALTRAD](http://baltrad.eu/) datahub.
 
 For the radar data of a specific country to be available within BALTRAD, several conditions need to be met:
 
