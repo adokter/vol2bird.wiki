@@ -1,5 +1,3 @@
-## vol2bird installation
-
 Copyright 2015 Adriaan Dokter (University of Amsterdam) & Netherlands eScience Centre
 
 If you are interested to collaborate and use this software, please contact me at a.m.dokter@uva.nl
