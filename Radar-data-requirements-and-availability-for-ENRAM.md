@@ -45,7 +45,7 @@ As of October 2015, the following countries deliver data at BALTRAD for which we
 |Latvia 	|X |- |? |- | |- |
 |Luxembourg	|X |X |? |- | |- |
 |Malta  	|X |X |? |- | |- |
-|Netherlands	|X |X |X |- |X |- |
+|Netherlands	|X |X |X |X |X |X |
 |Norway		|X |X |X |- | |- |
 |Poland		|X |X |? |- | |- |
 |Portugal	|X |- |? |- | |- |
