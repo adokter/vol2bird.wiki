@@ -16,13 +16,13 @@ For data to be available in BALTRAD, several conditions need to be met:
 
 In the figures and table below you can assess what is the current status of the data delivery to OPERA and BALTRAD
 
-####The availability of reflectivity data at ODYSSEY:
+####The availability of reflectivity data (DBZ) at ODYSSEY:
 ![reflectivity availability October 2015](dbz_availability201510.png)
 
-####The availability of radial velocity data at ODYSSEY:
+####The availability of radial velocity (VRAD) data at ODYSSEY:
 ![reflectivity availability October 2015](vrad_availability201510.png)
 
-####Country status Oct 2015
+##Country status Oct 2015
 As of October 2015, the following countries deliver data at BALTRAD for which we can extract bird information:
 
 |country | sends DBZ | sends VRAD | VRAD quality ok | data at BALTRAD | vol2bird tested      | all OK         | 
@@ -59,7 +59,7 @@ As of October 2015, the following countries deliver data at BALTRAD for which we
 |Switzerland	|X |- |X |- | |- |
 |UK		|X |X |X |X |X |X |
 
-####Country national archives time span
+##Country national archives time span
 Data was collected using a questionnaire filled out at the September 2014 OPERA meeting at KNMI, the Netherlands. Countries were asked in which year they started archiving weather radar data, both in a national archive, and at the ODYSSEY datahub.
 
 |country | DBZ national | VRAD national | DBZ ODYSSEY | VRAD ODYSSEY | Comments |
