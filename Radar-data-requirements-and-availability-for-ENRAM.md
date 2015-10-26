@@ -44,8 +44,7 @@ As of October 2015, the following countries deliver data at BALTRAD for which we
 |Ireland	|X |X |X |- | |- |
 |Italy  	|- |- |- |- | |- |
 |Latvia 	|X |- |? |- | |- |
-|Luxembourg	|X |X |? |- | |- |
-|Malta  	|X |X |? |- | |- |
+|Malta  	|- |- |? |- | |- |
 |Netherlands	|X |X |X |X |X |X |
 |Norway		|X |X |X |- | |- |
 |Poland		|X |X |? |- | |- |
@@ -81,7 +80,6 @@ Data was collected using a questionnaire filled out at the September 2014 OPERA 
 |Ireland	|2012|?   |2012|2014|dates to be confirmed|
 |Italy  	|2007|2007|?   |?   ||
 |Latvia 	|?   |?   |?   |?   ||
-|Luxembourg 	|?   |?   |?   |?   ||
 |Malta	 	|?   |?   |?   |?   ||
 |Netherlands	|2008|2008|2012|2012||
 |Norway		|2006|2006|?   |?   ||
