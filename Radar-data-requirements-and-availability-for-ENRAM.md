@@ -60,7 +60,7 @@ As of October 2015, the following countries deliver data at BALTRAD for which we
 |UK		|X |X |X |X |X |X |
 
 ####Country national archives time span
-Questionnaire filled out at the September 2014 OPERA meeting at KNMI, the Netherlands. Countries were asked in which year they started archiving weather radar data, both in a national archive, and at the ODYSSEY datahub.
+Data was collected using a questionnaire filled out at the September 2014 OPERA meeting at KNMI, the Netherlands. Countries were asked in which year they started archiving weather radar data, both in a national archive, and at the ODYSSEY datahub.
 
 |country | DBZ national | VRAD national | DBZ ODYSSEY | VRAD ODYSSEY | Comments |
 |:-------|:------------:|:-------------:|:-----------:|:------------:|:---------|
@@ -78,7 +78,7 @@ Questionnaire filled out at the September 2014 OPERA meeting at KNMI, the Nether
 |Greece		|?   |?   |?   |?   ||
 |Hungary	|2000|2000|2013|?   ||
 |Iceland	|?   |?   |?   |?   ||
-|Ireland	|2012|-   |2012|2014||dates to be confirmed|
+|Ireland	|2012|?   |2012|2014|dates to be confirmed|
 |Italy  	|2007|2007|?   |?   ||
 |Latvia 	|?   |?   |?   |?   ||
 |Luxembourg 	|?   |?   |?   |?   ||
@@ -94,4 +94,4 @@ Questionnaire filled out at the September 2014 OPERA meeting at KNMI, the Nether
 |Spain		|2008|2008|2012|2015||
 |Sweden		|2005|2005|2012|2014||
 |Switzerland	|2004|2004|?   |?   ||
-|UK		|2013|2013|2012|2015||1 year rolling archive|
+|UK		|2013|2013|2012|2015|1 year rolling archive|
