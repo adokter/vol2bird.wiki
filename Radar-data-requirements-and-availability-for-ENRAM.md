@@ -42,6 +42,7 @@ As of October 2015, the following countries deliver data at BALTRAD for which we
 |Hungary	|X |- |? |- | |- |
 |Iceland	|- |- |? |- | |- |
 |Ireland	|X |X |X |- | |- |
+|Italy  	|- |- |- |- | |- |
 |Latvia 	|X |- |? |- | |- |
 |Luxembourg	|X |X |? |- | |- |
 |Malta  	|X |X |? |- | |- |
@@ -57,3 +58,40 @@ As of October 2015, the following countries deliver data at BALTRAD for which we
 |Sweden		|X |X |X |X |X |X |
 |Switzerland	|X |- |X |- | |- |
 |UK		|X |X |X |X |X |X |
+
+####Country national archives time span
+Questionnaire filled out at the September 2014 OPERA meeting at KNMI, the Netherlands. Countries were asked in which year they started archiving weather radar data, both in a national archive, and at the ODYSSEY datahub.
+
+|country | DBZ national | VRAD national | DBZ ODYSSEY | VRAD ODYSSEY | Comments |
+|:-------|:------------:|:-------------:|:-----------:|:------------:|:---------|
+|Austria	|2011|2011|?   |?   ||
+|Belgium	|2002|2002|2013|?   ||
+|Bulgaria	|?   |?   |?   |?   ||
+|Croatia	|2008?|2008?|2012|2013||
+|Cyprus		|?   |?   |?   |?   ||
+|Czech rep.	|2001|2013|?   |?   ||
+|Denmark	|2005|2005|?   |?   ||
+|Estonia	|2009|2009|?   |?   ||
+|Finland	|1999|1999|?   |?   ||
+|France		|2010|2011|2011|2011|national archive in BUFR|
+|Germany	|2006|2008|2012|2015|national archive in BUFR|
+|Greece		|?   |?   |?   |?   ||
+|Hungary	|2000|2000|2013|?   ||
+|Iceland	|?   |?   |?   |?   ||
+|Ireland	|2012|-   |2012|2014||dates to be confirmed|
+|Italy  	|2007|2007|?   |?   ||
+|Latvia 	|?   |?   |?   |?   ||
+|Luxembourg 	|?   |?   |?   |?   ||
+|Malta	 	|?   |?   |?   |?   ||
+|Netherlands	|2008|2008|2012|2012||
+|Norway		|2006|2006|?   |?   ||
+|Poland		|2011|2011|?   |?   ||
+|Portugal	|? |? |? |? ||
+|Romania 	|? |? |? |? ||
+|Serbia		|? |? |? |? ||
+|Slovakia	|? |? |? |? ||
+|Slovenia	|? |? |? |? ||
+|Spain		|2008|2008|2012|2015||
+|Sweden		|2005|2005|2012|2014||
+|Switzerland	|2004|2004|?   |?   ||
+|UK		|2013|2013|2012|2015||1 year rolling archive|
