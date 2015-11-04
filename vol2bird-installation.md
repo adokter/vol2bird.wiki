@@ -28,11 +28,12 @@ To only install RAVE do
 ```
 
 ### Installing confuse
+Confuse can be installed from [source](http://www.nongnu.org/confuse/), and is available in Linux package managers.
+
 On Mac OSX `confuse` can be installed via Macports:
 ```
 port install libconfuse
-port install numpy-27
 ```
 
 ### Installing vol2bird
-
+Use the Makefile

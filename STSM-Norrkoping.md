@@ -22,10 +22,6 @@ We first identified a to-do list for this week
 Discussion Anders Henja:
 1. need to change vol2bird code such that it no longer uses global objects to contain the data
 
-./setup --prefix=/opt/baltrad --subsystems=STANDALONE_RAVE
-port install numpy-27
-```
-
 ### Wednesday 14-10-2015
 
 ### Thursday 15-10-2015
@@ -37,10 +33,10 @@ port install numpy-27
 * installed the code on the Odyssee Development Environment (ODE) in Karlstad.
 
 
-##Introduction:
+###Introduction:
 - The Initial goals we had for this STSM were based on the assumption that the algorithm had already been tested and implemented at the BALTRAD server. Unfortunately this had not been done yet. A large part of this STSM has been used for adapting the code so that it can be implemented on the BALTRAD server, so that we can start to operationally produce bird profiles from all European radars. 
 
-##Goals reached:
+###Goals reached:
 - determined period for testing algorithm: 9-11 October
 - produced OPERA radar composite images for this period
 - secured data from the 9 countries that have made both DBZ and VRAD available
@@ -59,5 +55,5 @@ port install numpy-27
 - compiled and tested the code on the OPERA Development Environment (ODE); testing the code here can lead to quick implementation at the BALTRAD server
 - discussed how the output of the algorithm could be made available for users
 
-##Outlook
+###Outlook
 - It is now much easier to produce bird density profiles from OPERA data. The algorithm is now moe generic so that it can 

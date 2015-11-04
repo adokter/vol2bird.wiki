@@ -14,10 +14,10 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /where/lon						5.176			[Double]	#Longitude
 /where/lat						52.101			[Double]	#Latitude
 /where/height					44.0			[Double]	#Height of the radar antenna [m] a.s.l.
-/where/levels					12				[Long]		#Number of levels in the profile
+/where/levels					20				[Long]		#Number of levels in the profile
 /where/interval					200.0			[Double]	#Height interval
 /where/minheight				100.0			[Double]	#Minimum height in the profile [m] a.s.l.
-/where/maxheight				3000.0			[Double]	#Maximum height in the profile [m] a.s.l.
+/where/maxheight				4000.0			[Double]	#Maximum height in the profile [m] a.s.l.
 /how														#Group => copy all attributes from volume file
 /dataset1													#Group
 /dataset1/what												#Group
@@ -43,36 +43,36 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /dataset1/data1/what/offset		0.0				[Double]	#Offset
 /dataset1/data1/what/nodata		-9999.0			[Double]	#Nodata indicator
 /dataset1/data1/what/undetect	9999.0			[Double]	#Undetect indicator
-/dataset1/data1/data			1x12 array		[Dataset]	#Dataset containing profile heights
+/dataset1/data1/data			1x20 array		[Dataset]	#Dataset containing profile heights
 
 ... --> only changing those variables that are different w.r.t. /dataset1/data1
 
 /dataset1/data2/what/quantity	"dbz_bird"*		[String]	#Bird reflectivity factor [dBZ]
-/dataset1/data2/data			1x12 array		[Dataset]	#Dataset containing bird reflectivities
+/dataset1/data2/data			1x20 array		[Dataset]	#Dataset containing bird reflectivities
 ...
 /dataset1/data3/what/quantity	"eta_bird"*		[String]	#Bird reflectivity [cm2/km3]
-/dataset1/data3/data			1x12 array		[Dataset]	#Dataset containing bird reflectivities
+/dataset1/data3/data			1x20 array		[Dataset]	#Dataset containing bird reflectivities
 ...
 /dataset1/data4/what/quantity	"dens_bird"*	[String]	#Bird density
-/dataset1/data4/data			1x12 array		[Dataset]	#Dataset containing bird densities
+/dataset1/data4/data			1x20 array		[Dataset]	#Dataset containing bird densities
 ...
 /dataset1/data5/what/quantity	"ff_bird"*		[String]	#Bird flight ground speed
-/dataset1/data5/data			1x12 array		[Dataset]	#Dataset containing bird flight ground speeds
+/dataset1/data5/data			1x20 array		[Dataset]	#Dataset containing bird flight ground speeds
 ...
 /dataset1/data6/what/quantity	"dd_bird"*		[String]	#Bird flight direction
-/dataset1/data6/data			1x12 array		[Dataset]	#Dataset containing bird directions
+/dataset1/data6/data			1x20 array		[Dataset]	#Dataset containing bird directions
 ...
 /dataset1/data7/what/quantity	"ff_dev"		[String]	#Standard deviation of VVP fit
-/dataset1/data7/data			1x12 array		[Dataset]	#Dataset containing VVP standard deviations
+/dataset1/data7/data			1x20 array		[Dataset]	#Dataset containing VVP standard deviations
 ...
 /dataset1/data8/what/quantity	"n_dbz"*		[String]	#Number of samples used for dBZ profile
-/dataset1/data8/data			1x12 array		[Dataset]	#Dataset containing number of samples for dBZ
+/dataset1/data8/data			1x20 array		[Dataset]	#Dataset containing number of samples for dBZ
 ...
 /dataset1/data9/what/quantity	"n_vrad"*		[String]	#Number of samples used for velocity profile
-/dataset1/data9/data			1x12 array		[Dataset]	#Dataset containing number of samples for v
+/dataset1/data9/data			1x20 array		[Dataset]	#Dataset containing number of samples for v
 ...
 /dataset1/data10/what/quantity	"DBZH"			[String]	#Reflectivity profile
-/dataset1/data10/data			1x12 array		[Dataset]	#Dataset containing reflecticity profile
+/dataset1/data10/data			1x20 array		[Dataset]	#Dataset containing reflecticity profile
 
 
 
