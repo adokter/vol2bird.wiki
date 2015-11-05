@@ -2,7 +2,7 @@
 
 From 11-16 October 2016 Adriaan Dokter (University of Amsterdam)and Hidde Leijnse (Royal Netherlands Institute of Meteorology, KNMI) visited the Swedish Meteorological and Hydrological Institute (SMHI) in Norrköping, Sweden, for two short-term scientific missions (STSMs). The aim of the STSM was to integrate the bird [algorithm](http://rsif.royalsocietypublishing.org/content/8/54/30) developed by Dokter et al. that produces VPBs (vertical profile of birds) into the BALTRAD toolbox, in collaboration with BALTRAD developers of SMHI, in particular Dr. Günther Haase and Dr. Anders Henja. Integration of the algorithm into the BALTRAD toolbox allows straightforward generation of VPBs for all European radars delivering volume data to BALTRAD. A second aim was, after integration of the algorithm, to compile a case study dataset for as many radars and countries as possible.
 
-![Fig. 1. Swedish meteorological and hydrological institute (SMHI), Norrköping, Sweden](enram_shmi.jpeg)
+![Fig. 1. Swedish meteorological and hydrological institute (SMHI), Norrköping, Sweden](enram_smhi.jpeg)
 
 Most effort was spent into realizing the first aim, which was a prerequisite for completing the aim of compiling a case study dataset. When applying for these STSMs the expectation was that the algorithm would have been tested and implemented on the BALTRAD server already by mid 2015. Refactoring of the code by the Netherlands eScience Centre however took more time than expected. A large part of this STSM was therefore spent on testing the new refactored code, and on adapting the code so that it can be implemented into the BALTRAD toolbox, which is currently the main bottleneck towards the goal of operationally producing bird profiles for all European radars. 
 
