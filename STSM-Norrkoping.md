@@ -1,6 +1,6 @@
 ##Introduction:
 
-From 11-16 October 2016 Adriaan Dokter (University of Amsterdam)and Hidde Leijnse (Royal Netherlands Institute of Meteorology, KNMI) visited the Swedish Meteorological and Hydrological Institute (SMHI) in Norrköping, Sweden, for two short-term scientific missions (STSMs). The aim of the STSM was to integrate the bird [algorithm](http://rsif.royalsocietypublishing.org/content/8/54/30) developed by Dokter et al. that produces VPBs (vertical profile of birds) into the BALTRAD toolbox, in collaboration with BALTRAD developers of SMHI, in particular Dr. Günther Haase and Dr. Anders Henja. Integration of the algorithm into the BALTRAD toolbox allows straightforward generation of VPBs for all European radars delivering volume data to BALTRAD. A second aim was, after integration of the algorithm, to compile a case study dataset for as many radars and countries as possible.
+From 11-16 October 2016 Adriaan Dokter (University of Amsterdam) and Hidde Leijnse (Royal Netherlands Meteorological Institute, KNMI) visited the Swedish Meteorological and Hydrological Institute (SMHI) in Norrköping, Sweden, for two short-term scientific missions (STSMs). The aim of the STSMs was to integrate the [bird algorithm](http://rsif.royalsocietypublishing.org/content/8/54/30) developed by Dokter et al. that produces VPBs (vertical profile of birds) into the BALTRAD toolbox. This integration is carried out in collaboration with BALTRAD developers of SMHI, in particular Dr. Günther Haase and Dr. Anders Henja. Integration of the algorithm into the BALTRAD toolbox allows straightforward generation of VPBs for all European radars delivering volume data to BALTRAD. A second aim was, after integration of the algorithm, to compile a case study dataset for as many radars and countries as possible.
 
 ![Fig. 1. Swedish meteorological and hydrological institute (SMHI), Norrköping, Sweden](enram_smhi.jpeg)
 *Fig. 1. Swedish meteorological and hydrological institute (SMHI), Norrköping, Sweden*
@@ -10,7 +10,7 @@ Most effort was spent into realizing the first aim, which was a prerequisite for
 ![Fig. 2. OPERA, ODYSSEY and BALTRAD](enram-odyssey-baltrad.png)
 *Fig. 2. OPERA, ODYSSEY and BALTRAD*
 
-Figure 2 shows the current radar infrastructure we propose to use and develop within ENRAM. The bird algorithm is to be implemented in the BALTRAD toolbox. The BALTRAD is to receive a copy of all volume data sent to the OPERA data centre. BALTRAD has a very flexible infrastructure for implementing operational algorithms acting on radar volume data, which makes implementation of the bird algorithm there feasible. BALTRAD is to produce the VPBs for all European radars. These VPB products are to be forwarded to KNMI and collected within the KNMI data centre.
+Figure 2 shows the current radar infrastructure we propose to use and develop within ENRAM. The bird algorithm is to be implemented in the BALTRAD toolbox. The BALTRAD server is to receive a copy of all volume data sent to the OPERA data centre. BALTRAD has a very flexible infrastructure for implementing operational algorithms acting on radar volume data, which makes implementation of the bird algorithm there feasible. BALTRAD is to produce the VPBs for all European radars. These VPB products are to be forwarded to KNMI and collected within the KNMI data centre.
 
 -----------------
 
@@ -24,16 +24,17 @@ We first identified a to-do list for this week:
 1. Generate composite images of European radars to make a horizon scan of which radars provide data suitable for quantifying bird migration.
 1. Make an inventory of Z and V data availability and Nyquist intervals for each radar
 1. Determine strategy for handling data requests and support by ENRAM members
-1. Following a discussion with Anders Henja (lead programmer of BALTRAD), we identified an important modification of the algorithm that was required to integrate it into the production system of BALTRAD. Due to the refactoring by the Netherlands eScience centre the code was no longer thread-safe, which is not acceptable  because BALTRAD runs in a parallel computing environment. The `vol2bird` code therefore needed to be adjusted,ß such that no longer global objects are used to contain the data.
+1. Following a discussion with Anders Henja (lead programmer of BALTRAD), we identified an important modification of the algorithm that was required to integrate it into the production system of BALTRAD. Due to the refactoring by the Netherlands eScience centre the code was no longer thread-safe, which is not acceptable  because BALTRAD runs in a parallel computing environment. The `vol2bird` code therefore needed to be adjusted, such that global objects are no longer used to contain the data.
 
 ## composite imagery
-Several noteworthy features of the reflecitivity composite during this migration events were identified:
-* Spain, Hungary, Latvia: many sources of radio noise are visible in the imagery (showing as spikes), which will require methods to correct and remove these sources of noise.
-* Sweden and Finland show much weaker signals compared to Norway. Especially to close distance between the southern Norwegian and Swedish radars suggest these differences cannot be solely attributed to differences in migration intensity. Likely these countries apply different pre-processing to their data.
-* S-band radars southern France show a much longer detection range than C-band radars, suggesting the signal to noise ratio of S-band radars is higher than of C-band radars.
 
 ![Fig. 3. Reflectivity composite for 2015-10-10 20:00 UTC](T_PABH21_C_EUOC_20151010200000.png)
 *Fig. 3. Reflectivity composite for 2015-10-10 20:00 UTC*
+
+Figure 3 shows the OPERA maximum-reflectivity composite for a night with a lot of bird migration across Europe. Several noteworthy features of the reflecitivity composite during this migration event were identified:
+* Spain, Hungary, Latvia: many sources of radio noise are visible in the imagery (showing as spikes), which will require methods to correct and remove these sources of noise.
+* Sweden and Finland show much weaker signals compared to Norway. Especially to close distance between the southern Norwegian and Swedish radars suggest these differences cannot be solely attributed to differences in migration intensity. Likely these countries apply different pre-processing to their data.
+* S-band radars southern France show a much longer detection range than C-band radars, suggesting the signal to noise ratio of S-band radars is higher than of C-band radars.
 
 ##Goals reached:
 
@@ -47,14 +48,14 @@ Several noteworthy features of the reflecitivity composite during this migration
 - made the code generally applicable to both conventional radars and dual-pol radars
 - compiled and tested the code on the OPERA Development Environment (ODE); testing the code here can lead to quick implementation at the BALTRAD server
 - debugged the code for memory leaks introduced by the modifications and refactoring
-- installed the code on the Odyssee Development Environment (ODE) in Karlstad.
+- installed the code on the OPERA Development Environment (ODE) in Karlstad.
 
 ##### Compilation of case study dataset
 - selected a time period for testing the algorithm in a case study: 9-11 October
 - produced OPERA radar composite images for this period
-- secured data from the 9 countries that have made both DBZ and VRAD available (event (BE, DK, EE, FI, FR, HR, NL, SE, SI, UK)
+- secured data from the 10 countries that have made both DBZ and VRAD available (BE, DK, EE, FI, FR, HR, NL, SE, SI, UK)
 - secured data from Angelholm radar for the intercomparison campaign period
-- made an inventory of the data availability
+- made an inventory of the data availability and Nyquits velocities
 
 ##### documentation
 - made an open access github repository with the code and its documentation
@@ -69,14 +70,14 @@ Several noteworthy features of the reflecitivity composite during this migration
 It is now much easier to produce bird density profiles from OPERA data. The algorithm is more generic so that it can deal with a wider range of radars.
 
 #####Milestone 2: defined a standard output format, compatible with ODIM-h5
-[HDF5](https://www.hdfgroup.org/HDF5) is a file format that makes possible the management of extremely large and complex data collections. Using HDF5 as a file format, OPERA has defined the [ODIM_h5](https://github.com/adokter/vol2bird/blob/master/documentation/OPERA2014-O4-ODIM-H5-v2.2.pdf) data model for the storage of radar data. Using the conventions of ODIM-h5 we have defined a data model for the storage of vertical profiles of birds (VPBs). The data model can be found in appendix 1.
+[HDF5](https://www.hdfgroup.org/HDF5) is a file format that makes possible the management of extremely large and complex data collections. Using HDF5 as a file format, OPERA has defined the HDF5 representation of the OPERA Data Information Model [ODIM_h5](http://eumetnet.eu/sites/default/files/OPERA2014_O4_ODIM_H5_v2.2.pdf) for the storage of radar data. Using the conventions of ODIM-h5 we have defined a data model for the storage of vertical profiles of birds (VPBs). The data model can be found in appendix 1.
 
 #####Milestone 3: compilation of the algorithm on the OPERA Development environment (ODE).
-The ODE is located on the same server as the operational BALTRAD system, which is therefore a great step towards operationalisation of the algorithm
+The ODE is located on the same server as the operational BALTRAD system, which is therefore a great step towards operationalisation of the algorithm.
 
 ## In progress / to be completed
-1. several small compatibility issues need to solved: handling data stored not in unsigned char, reading wavelength from file, etc. For a complete list see the [issues](https://github.com/adokter/vol2bird/issues) on github.
-1. write routines that write algorithm output to an ODIM-H5 file, using the data model we defined in this STSM
+1. several small compatibility issues need to be solved: handling data stored not in unsigned char, reading wavelength from file, etc. For a complete list see the [issues](https://github.com/adokter/vol2bird/issues) on github.
+1. write routines that write algorithm output to an ODIM-h5 file, using the data model we defined in this STSM
 1. write a python wrapper around the algorithm, for integration in the production pipeline. A prototype of this python wrapper has been provided by Anders Henja, which still needs to be adjusted to the bird algorithm.
 1. Apply algorithm to all data for 9-11 October
 1. Visualize output of the case study
@@ -89,12 +90,16 @@ The ODE is located on the same server as the operational BALTRAD system, which i
 ##Individual contributions
 
 #####Adriaan Dokter
-My STSM focussed on compiling, testing and adjusting the qualitative functioning of the code in the new Baltrad environment. I identified a suitable migration period throughout Europe that could be used as a test case. A large portion of my time was spent on repairing the new `vol2bird` version, which no longer produced correct output after refactoring by the Netherlands eScience centre. Using intercomparisons of the output of the refactored version with the base version of the algorithm, bugs and the algorithm workflow was corrected. I set up an open github repository for the algorithm software with associated wiki web page for communicating radar data availability and data requirements to the ENRAM community. Here the installation procedures for the algorithm in the new BALTRAD environment were documented. I adjusted the algorithm to be  compatibility with dual-pol radar. Finally on the last day I managed to compile the code on the Opera Development Environment (ODE), which is the same server as the operational production system for BALTRAD.
+My STSM focussed on compiling, testing and adjusting the qualitative functioning of the code in the new Baltrad environment. I identified a suitable migration period throughout Europe that could be used as a test case. A large portion of my time was spent on repairing the new `vol2bird` version, which no longer produced correct output after refactoring by the Netherlands eScience centre. Using intercomparisons of the output of the refactored version with the base version of the algorithm, bugs and the algorithm workflow was corrected. I set up an open github repository for the algorithm software with associated wiki web page for communicating radar data availability and data requirements to the ENRAM community. Here the installation procedures for the algorithm in the new BALTRAD environment were documented. I adjusted the algorithm to be compatibile with dual-pol radar data. Finally on the last day I managed to compile the code on the Opera Development Environment (ODE), which is the same server as the operational production system for BALTRAD.
 
 #####Hidde Leijnse
-My STSM focussed on streamlining the code to make it compatible with meteorological data:
+Most of my STSM focussed on streamlining the code to make it compatible with meteorological data:
 - defining the ENRAM-ODIM-h5 format
 - making the code thread safe
-- making composite imagery
-- securing data for case study period, including Belgium
 - selection of scans based on Nyquist velocity
+- made a start with implementing the output ENRAM-ODIM-h5 format in the code
+
+I also worked on selecting a time period for the case study:
+- making composite imagery
+- securing data for case study period, including Belgium (for which no VRAD data were available at BALTRAD)
+
