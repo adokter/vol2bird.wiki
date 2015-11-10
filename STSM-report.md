@@ -7,7 +7,7 @@ From 11-16 October 2016 Adriaan Dokter (University of Amsterdam) and Hidde Leijn
 
 Most effort was spent into realizing the first aim, which was a prerequisite for completing the aim of compiling a case study dataset. When applying for these STSMs the expectation was that the algorithm would have been tested and implemented on the BALTRAD server already by mid 2015. Refactoring of the code by the Netherlands eScience Centre however took more time than expected. A large part of this STSM was therefore spent on testing the new refactored code, and on adapting the code so that it can be implemented into the BALTRAD toolbox, which is currently the main bottleneck towards the goal of operationally producing bird profiles for all European radars. 
 
-![Fig. 2. OPERA, ODYSSEY and BALTRAD](enram-odyssey-baltrad.jpeg)
+![Fig. 2. OPERA, ODYSSEY and BALTRAD](enram-odyssey-baltrad.png)
 *Fig. 2. OPERA, ODYSSEY and BALTRAD*
 
 Figure 2 shows the current radar infrastructure we propose to use and develop within ENRAM. The bird algorithm is to be implemented in the BALTRAD toolbox. The BALTRAD server is to receive a copy of all volume data sent to the OPERA data centre. BALTRAD has a very flexible infrastructure for implementing operational algorithms acting on radar volume data, which makes implementation of the bird algorithm there feasible. BALTRAD is to produce the VPBs for all European radars. These VPB products are to be forwarded to KNMI and collected within the KNMI data centre.
@@ -28,7 +28,7 @@ We first identified a to-do list for this week:
 
 ## composite imagery
 
-![Fig. 3. Reflectivity composite for 2015-10-10 20:00 UTC](T_PABH21_C_EUOC_20151010200000.jpeg)
+![Fig. 3. Reflectivity composite for 2015-10-10 20:00 UTC](T_PABH21_C_EUOC_20151010200000.png)
 *Fig. 3. Reflectivity composite for 2015-10-10 20:00 UTC*
 
 Figure 3 shows the OPERA maximum-reflectivity composite for a night with a lot of bird migration across Europe. Several noteworthy features of the reflecitivity composite during this migration event were identified:
