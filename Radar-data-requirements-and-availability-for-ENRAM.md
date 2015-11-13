@@ -1,6 +1,6 @@
 ## radar data requirements
 1. `vol2bird` requires volume data, i.e. data consisting of a set of scans at different elevations
-2. The radar volume data needs to be stored in an [HDF5](https://www.hdfgroup.org/HDF5/) file, which is structured in [OPERA ODIM_h5 format](https://github.com/adokter/vol2bird/blob/master/documentation/OPERA2014-O4-ODIM-H5-v2.2.pdf).
+2. The radar volume data needs to be stored in an [HDF5](https://www.hdfgroup.org/HDF5/) file, which is structured in [OPERA ODIM_h5 format](http://www.eumetnet.eu/sites/default/files/OPERA2014_O4_ODIM_H5_v2.2.pdf).
 3. The volume data needs to contain both reflectivity and radial velocity quantities.
 4. The quality of the radial velocity should be sufficient. This means that radial velocities are too heavily folded (which occurs when data is collected at pulse repetition frequencies that produces [velocity ambiguity](https://en.wikipedia.org/wiki/Frequency_ambiguity_resolution) / a low Nyquist velocity. 
 
