@@ -38,7 +38,7 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /dataset1/data1/what/quantity	"HGHT"			[String]	#Height [km???] a.s.l???
 /dataset1/data1/what/gain		1.0				[Double]	#Gain
 /dataset1/data1/what/offset		0.0				[Double]	#Offset
-/dataset1/data1/what/nodata		NaN			[Double]	#Nodata indicator
+/dataset1/data1/what/nodata		NaN				[Double]	#Nodata indicator
 /dataset1/data1/what/undetect	9999.0			[Double]	#Undetect indicator
 /dataset1/data1/data			1x20 array		[Dataset]	#Dataset containing profile heights
 
@@ -65,13 +65,13 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /dataset1/data7/what/quantity	"eta"*			[String]	#Bird reflectivity [cm2/km3]
 /dataset1/data7/data			1x20 array		[Dataset]	#Dataset containing bird reflectivities
 ...
-/dataset1/data8/what/quantity	"dens"*		[String]	#Bird density
+/dataset1/data8/what/quantity	"dens"*			[String]	#Bird density
 /dataset1/data8/data			1x20 array		[Dataset]	#Dataset containing bird densities
 ...
-/dataset1/data10/what/quantity	"n"			[String]	#Number of samples used for bird velocity profile
+/dataset1/data10/what/quantity	"n"				[String]	#Number of samples used for bird velocity profile
 /dataset1/data10/data			1x20 array		[Dataset]	#Dataset containing number of samples for vvp
 ...
-/dataset1/data11/what/quantity	"n_dbz"		[String]	#Number of samples used for dBZ profile
+/dataset1/data11/what/quantity	"n_dbz"			[String]	#Number of samples used for dBZ profile
 /dataset1/data11/data			1x20 array		[Dataset]	#Dataset containing number of samples for dBZ
 ...
 /dataset1/data12/what/quantity	"sd_vvp"*		[String]	#Standard deviation of VVP fit
