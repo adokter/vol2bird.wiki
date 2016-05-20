@@ -16,8 +16,8 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /where/height					44.0			[Double]	#Height of the radar antenna [m] a.s.l.
 /where/levels					20				[Long]		#Number of levels in the profile
 /where/interval					200.0			[Double]	#Height interval
-/where/minheight					0.0				[Double]	#Minimum height in the profile [m] a.s.l.
-/where/maxheight					4000.0			[Double]	#Maximum height in the profile [m] a.s.l.
+/where/minheight				0.0				[Double]	#Minimum height in the profile [m] a.s.l.
+/where/maxheight				4000.0			[Double]	#Maximum height in the profile [m] a.s.l.
 /how														#Group => copy all attributes from volume file
 /how/beamwidth					1.0				[Double]	#radar beam width [deg]
 /how/clutterMap					"clutter.h5"	[String]	#Filename of cluttermap [string]
@@ -35,7 +35,7 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /dataset1													#Group
 /dataset1/data1												#Group
 /dataset1/data1/what										#Group
-/dataset1/data1/what/quantity	"height"			[String]	#Height [km???] a.s.l???
+/dataset1/data1/what/quantity	"HGHT"			[String]	#Height [km???] a.s.l???
 /dataset1/data1/what/gain		1.0				[Double]	#Gain
 /dataset1/data1/what/offset		0.0				[Double]	#Offset
 /dataset1/data1/what/nodata		NaN			[Double]	#Nodata indicator
@@ -47,28 +47,28 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /dataset1/data2/what/quantity	"width"*		[String]	#Layer width [m]
 /dataset1/data2/data			1x20 array		[Dataset]	#Dataset containing width of each layer
 ...
-/dataset1/data3/what/quantity	"ff"		[String]	#Bird flight ground speed
+/dataset1/data3/what/quantity	"ff"			[String]	#Bird flight ground speed
 /dataset1/data3/data			1x20 array		[Dataset]	#Dataset containing bird flight ground speeds
 ...
-/dataset1/data4/what/quantity	"dd"		[String]	#Bird flight direction
+/dataset1/data4/what/quantity	"dd"			[String]	#Bird flight direction
 /dataset1/data4/data			1x20 array		[Dataset]	#Dataset containing bird directions
 ...
-/dataset1/data5/what/quantity	"w"		[Double]	#vertical bird speed [m/s]
+/dataset1/data5/what/quantity	"w"				[Double]	#vertical bird speed [m/s]
 /dataset1/data5/data			1x20 array		[Dataset]	#Dataset containing bird's vertical (positive upwards) speed (unreliable!)
 ...
-/dataset1/data6/what/quantity	"gap"*		[String]	# indicator of azimuthal gap without data detected
+/dataset1/data6/what/quantity	"gap"*			[String]	# indicator of azimuthal gap without data detected
 /dataset1/data6/data			1x20 array		[Dataset]	# Dataset containing gap indicators, 1 when gap present, otherwise 0.
 ...
-/dataset1/data6/what/quantity	"dbz"*		[String]	#Bird reflectivity factor [dBZ]
+/dataset1/data6/what/quantity	"dbz"*			[String]	#Bird reflectivity factor [dBZ]
 /dataset1/data6/data			1x20 array		[Dataset]	#Dataset containing bird reflectivities
 ...
-/dataset1/data7/what/quantity	"eta"*		[String]	#Bird reflectivity [cm2/km3]
+/dataset1/data7/what/quantity	"eta"*			[String]	#Bird reflectivity [cm2/km3]
 /dataset1/data7/data			1x20 array		[Dataset]	#Dataset containing bird reflectivities
 ...
-/dataset1/data8/what/quantity	"dens"*	[String]	#Bird density
+/dataset1/data8/what/quantity	"dens"*		[String]	#Bird density
 /dataset1/data8/data			1x20 array		[Dataset]	#Dataset containing bird densities
 ...
-/dataset1/data10/what/quantity	"n"		[String]	#Number of samples used for bird velocity profile
+/dataset1/data10/what/quantity	"n"			[String]	#Number of samples used for bird velocity profile
 /dataset1/data10/data			1x20 array		[Dataset]	#Dataset containing number of samples for vvp
 ...
 /dataset1/data11/what/quantity	"n_dbz"		[String]	#Number of samples used for dBZ profile
@@ -84,7 +84,7 @@ This quantity may vary between "DBZH", "DBZV","TH","TV", corresponding with DBZT
 /dataset1/data14/what/quantity	"n_all"*		[String]	#Number of samples used for total velocity profile
 /dataset1/data14/data			1x20 array		[Dataset]	#Dataset containing number of samples for vvp
 ...
-/dataset1/data15/what/quantity	"n_dbz_all"*		[String]	#Number of samples used for total dBZ profile
+/dataset1/data15/what/quantity	"n_dbz_all"*	[String]	#Number of samples used for total dBZ profile
 /dataset1/data15/data			1x20 array		[Dataset]	#Dataset containing number of samples for dBZ
 ...
 
