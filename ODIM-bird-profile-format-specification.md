@@ -71,7 +71,7 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /dataset1/data10/what/quantity	"n"				[String]	#Number of samples used for bird velocity profile
 /dataset1/data10/data			1x20 array		[Dataset]	#Dataset containing number of samples for vvp
 ...
-/dataset1/data11/what/quantity	"n_dbz"			[String]	#Number of samples used for dBZ profile
+/dataset1/data11/what/quantity	"n_dbz"*		[String]	#Number of samples used for dBZ profile
 /dataset1/data11/data			1x20 array		[Dataset]	#Dataset containing number of samples for dBZ
 ...
 /dataset1/data12/what/quantity	"sd_vvp"*		[String]	#Standard deviation of VVP fit
