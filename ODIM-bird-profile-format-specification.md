@@ -27,9 +27,10 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /how/minazim					0.0				[Double]	#Minimum azimuth used for profile
 /how/maxazim					360.0			[Double]	#Maximum azimuth used for profile
 /how/rcs_bird					10.0			[Double]	#Assumed bird radar cross-section [cm2]
-/how/clutterMap					"clutter.h5"	[String]	#File name of clutter map
 /how/task						"vol2bird"		[String]	#Name of the program that generated this file
 /how/task_args					"{see below}"	[String]	#Arguments of the program that generated this file
+/how/task_version				0.2.2			[String]	#version of the program that generated this file
+/how/wavelength					5.3			[Double]	#radar wavelength [cm]
 /how/comment					"Birds only"	[String]	#Indicator of how these profiles were generated
 
 /dataset1													#Group
