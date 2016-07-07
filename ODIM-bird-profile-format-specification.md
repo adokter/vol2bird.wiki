@@ -30,7 +30,7 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /how/task						"vol2bird"		[String]	#Name of the program that generated this file
 /how/task_args					"{see below}"	[String]	#Arguments of the program that generated this file
 /how/task_version				0.2.2			[String]	#version of the program that generated this file
-/how/wavelength					5.3			[Double]	#radar wavelength [cm]
+/how/wavelength						5.3			[Double]	#radar wavelength [cm]
 /how/comment					"Birds only"	[String]	#Indicator of how these profiles were generated
 
 /dataset1													#Group
