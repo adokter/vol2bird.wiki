@@ -17,10 +17,10 @@ For data to be available in BALTRAD, several conditions need to be met:
 In the figures and table below you can assess what is the current status of the data delivery to OPERA and BALTRAD
 
 ####The availability of reflectivity data (DBZ) at ODYSSEY:
-![reflectivity availability October 2015](dbz_availability201510.png)
+![reflectivity availability July 2016](Odyssey_Country_status_DBZ_20160614.png)
 
 ####The availability of radial velocity (VRAD) data at ODYSSEY:
-![reflectivity availability October 2015](vrad_availability201510.png)
+![reflectivity availability July 2016](Odyssey_Country_status_VRAD_20160614.png)
 
 ##Country status Oct 2015
 As of October 2015, the following countries deliver data at BALTRAD for which we can extract bird information:
