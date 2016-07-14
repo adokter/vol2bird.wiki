@@ -7,8 +7,8 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /what														#Group
 /what/object					"VP"			[String]	#Vertical profile
 /what/version					"H5rad 2.2"		[String]	#Version
-/what/date 						"YYYYMMDD"		[String]	#Date (copy from volume file)
-/what/time						"HHmmss"		[String]	#Time (copy from volume file)
+/what/date 						"YYYYMMDD"		[String]	#Nominal Date (copy from volume file)
+/what/time						"HHmmss"		[String]	#Nominal Time (copy from volume file)
 /what/source					"WMO:xxxxx"		[String]	#Radar (copy from volume file)
 /where														#Group
 /where/lon						5.176			[Double]	#Longitude
@@ -21,6 +21,9 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /how														#Group => copy all attributes from volume file
 /how/beamwidth					1.0				[Double]	#radar beam width [deg]
 /how/clutterMap					"clutter.h5"	[String]	#Filename of cluttermap [string]
+/how/dealiased					0				[Long]		#Whether dealiased radial velocities were use [0 no, 1 yes]
+/how/enddate 						"YYYYMMDD"		[String]	#Date (nominal date from last scan)
+/how/endtime						"HHmmss"		[String]	#Time (nominal time from last scan)
 /how/sd_vvp_thresh 				2.0				[Double]	#VVP radial velocity standard deviation [m/s]
 /how/minrange					5.0				[Double]	#Minimum range [km] used for profile
 /how/maxrange					25.0			[Double]	#Maximum range [km] used for profile
@@ -28,6 +31,8 @@ The vol2bird output format follows the [ODIM_H5 version 2.2](https://github.com/
 /how/maxazim					360.0			[Double]	#Maximum azimuth used for profile
 /how/rcs_bird					10.0			[Double]	#Assumed bird radar cross-section [cm2]
 /how/task						"vol2bird"		[String]	#Name of the program that generated this file
+/how/startdate 						"YYYYMMDD"		[String]	#Date (nominal date from first scan)
+/how/starttime						"HHmmss"		[String]	#Time (nominal time from first scan)
 /how/task_args					"{see below}"	[String]	#Arguments of the program that generated this file
 /how/task_version				0.2.2			[String]	#version of the program that generated this file
 /how/wavelength					5.3				[Double]	#radar wavelength [cm]
