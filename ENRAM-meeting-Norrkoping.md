@@ -89,11 +89,11 @@ Under the data quality working group of OPERA, we got permission to evaluate two
 * All countries but Sweden, Netherlands, France, Finland, Slovenia, and Croatia had reflectivity and/or radial velocity missing.
 * Slovenia, Croatia and Finland had consistently the Nyquist velocity too low, which had also the same value for each scan.
 * Most of the countries do not store the radar wavelength in the polar volume.
-* Vol2bird could only produce a dataset for France, Sweden, and Netherlands, indicated **in bold** in the list below.
+* Vol2bird could only produce a dataset for France, Sweden, and Netherlands, indicated *in bold* in the list below.
 
 ###Country-by-country evaluation
 
-####**FRANCE**
+####*FRANCE*
 all scans:
 ```
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
@@ -159,7 +159,7 @@ Warning: reflectivity factor missing, dropping scan 9 ...
 Warning: radial velocity missing, dropping scan 4 ...
 ```
 
-####**NETHERLANDS**
+####*NETHERLANDS*
 it looks for each first scan:
 ```
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
@@ -196,7 +196,7 @@ for all scans:
 Warning: radial velocity Nyquist interval (1.0 m/s) too low, dropping scan ...
 ```
 
-####**SWEDEN**
+####*SWEDEN*
 for all scans:
 ```
 Warning: using radar wavelength stored for scan 1 (5.350000 cm) for all scans ...
