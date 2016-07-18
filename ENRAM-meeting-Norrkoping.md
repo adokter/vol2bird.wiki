@@ -46,7 +46,7 @@ We reached the milestone of set up and testing this production pipeline. Pending
 
 
 ###4. Progress license OPERA - ENRAM
-* **ACTION** AD has sent email to Elena Saltikoff with results of this meeting, and requested an update on the licensing process. Licenses are decided by the general assembly of EUMETNET, i.e. a decision level above OPERA. AD will decide with Elena whether a license should include an option to give permissions for only profiles, volumes, and composites.
+* **ACTION** AD has sent email to Elena Saltikoff with results of this meeting, and requested an update on the licensing process. Licenses are decided by the general assembly of EUMETNET, i.e. a decision level above OPERA. AD will discuss with Elena whether a license should include an option to give permissions for profiles, volumes, and composites separately.
 
 ###5. North Sea / western Europe dataset
 We defined the critical actions needed to compile a large-scale migration case, being a main output / goal of the ENRAM COST action.
@@ -55,14 +55,14 @@ We defined the critical actions needed to compile a large-scale migration case, 
 * Fix problem overwriting of DBZ/VRAD files (see actions under 1 above, SWERAD)
 
 #### **Second priority**
-1. ** ACTION ** AD, GH will report to OPERA on findings of the 2 weeks of test data, and data quality issues. This document can also be sent to the OPERA user group. Deadline is 1 Aug, for it to be ready before next OPERA meeting
+1. **ACTION** AD, GH will report to OPERA on findings of the 2 weeks of test data, and data quality issues. This document can also be sent to the OPERA user group. Deadline is 1 Aug, for it to be ready before next OPERA meeting
 	 In this note we should list:
 	- Push OPERA to store Nyquist velocity
 	- Push OPERA to store wavelengths
 	- Move to 2 weeks test case data to full autumn 2016, due to lack of data
 	- Data quality/filtering
-1. ** ACTION ** Make configuration options settable per radar (AD)
-1. ** ACTION ** Add de-aliased VRAD to polar volumes generated in Baltrad by default (SVERAD)
+1. **ACTION** Make configuration options settable per radar (AD)
+1. **ACTION** Add de-aliased VRAD to polar volumes generated in Baltrad by default (SVERAD)
 1. Evaluate de-aliased wind data for bird migration cases.
 
 
