@@ -3,5 +3,5 @@
 * [Radar data requirements and availability](Radar-data-requirements-and-availability-for-ENRAM)
 * ENRAM STSMs and meeting minutes
      - [Norrkoping Oct 2015](STSM-Norrkoping)
-     - [Norrkoping Jul 2016](ENRAM-meeting-Norrkoping-july2016)
+     - [Norrkoping Jul 2016](ENRAM-meeting-Norrkoping)
 
