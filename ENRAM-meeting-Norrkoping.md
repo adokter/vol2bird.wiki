@@ -93,78 +93,110 @@ Under the data quality working group of OPERA, we got permission to evaluate two
 
 ###Country-by-country evaluation
 
-**FRANCE**
+####**FRANCE**
 all scans:
+```
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
+```
 
-SPAIN
+####SPAIN
 for all scans:
+```
 Warning: radial velocity missing, dropping scan ...
+```
 
-CZECK REPUBLIC
+####CZECK REPUBLIC
 for all scans:
+```
 Warning: requested reflectivity factor 'DBZH' missing, searching for alternatives ... Warning: reflectivity factor missing, dropping scan 0 ...
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
+```
 
 in autumn 2015 a lot also:
+```
 Warning: radial velocity missing, dropping scan ...
+```
 
-CROATIA
+####CROATIA
 for all scans:
+```
 Warning: radial velocity Nyquist interval (1.0 m/s) too low, dropping scan ...
+```
 
-GERMANY
+####GERMANY
 for all scans:
 Warning: requested reflectivity factor 'DBZH' missing, searching for alternatives ... Warning: reflectivity factor missing, dropping scan ...
 Warning: radial velocity missing, dropping scan ...
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
 
-BELGIUM
+####BELGIUM
 all scans:
+```
 Warning: radial velocity missing, dropping scan ...
 Warning: requested reflectivity factor 'DBZH' missing, searching for alternatives ... Warning: reflectivity factor missing, dropping scan 0 ...
+```
 (more in regular way)
 some (autumn 2015, though I didn't go through all spring data):
+```
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
+```
 
-FINLAND
+####FINLAND
 for all scans:
+```
 Warning: using radar wavelength stored for scan 1 (5.330000 cm) for all scans ...
 Warning: radial velocity Nyquist interval (7.7 m/s or 7.6 m/s) too low, dropping scan 0 ...
+```
 
-POLAND
+####POLAND
 for all scans:
+```
 Warning: requested reflectivity factor 'DBZH' missing, searching for alternatives ... Warning: reflectivity factor missing, dropping scan 9 ...
 Warning: radial velocity missing, dropping scan 4 ...
+```
 
-**NETHERLANDS**
+####**NETHERLANDS**
 it looks for each first scan:
+```
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
 Warning: radial velocity Nyquist interval (3.3 m/s) too low, dropping scan 0 ...
+```
 (always scan 0)
 
-NORWAY
+####NORWAY
 for all scans:
+```
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
 Warning: requested reflectivity factor 'DBZH' missing, searching for alternatives ... Warning: reflectivity factor missing, dropping scan 0 ...
 Warning: radial velocity missing, dropping scan 4 ...
+```
 
-UK
+####UK
 for all scans:
+```
 Warning: requested reflectivity factor 'DBZH' missing, searching for alternatives ... Warning: reflectivity factor missing, dropping scan ...
 Warning: using radar wavelength stored for scan 1 (5.346740 cm) for all scans Warning: radial velocity missing, dropping scan  ...
+```
 
-SWITZERLAND (only spring 2016)
+####SWITZERLAND (only spring 2016)
 for all scans:
+```
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
 Warning: radial velocity missing, dropping scan ...
+```
 
-SLOVENIA
+####SLOVENIA
 for all scans:
+```
 Warning: radial velocity Nyquist interval (1.0 m/s) too low, dropping scan ...
+```
 
-**SWEDEN**
+####**SWEDEN**
 for all scans:
+```
 Warning: using radar wavelength stored for scan 1 (5.350000 cm) for all scans ...
+```
 or:
+```
 Warning: radar wavelength not stored in polar volume. Using user-defined value of 5.300000 cm ...
+```
