@@ -18,7 +18,7 @@ Main aim of the meeting was to discuss specifications and immediately implement 
 
 We reached the milestone of set up and testing this production pipeline. Pending final permission from OPERA to run the production pipeline, it is currently running only for the data from Belgian and the Netherlands - which are the countries that already publish bird profile data via http://www.flysafe-birdtam.eu.
 
-###1. Discussing / setting up a production pipeline of bird profiles
+###1. Setting up a production pipeline of bird profiles
 1. Bird algorithm (vol2bird) was installed both in the Baltrad system (nordic countries), as well to act on the OPERA data stream (these are two separate data streams at SMHI)
 1. A Python wrapper for vol2bird and python scripts was installed on the production server at SMHI to generate bird profiles for newly incoming radar data (AH, AD)
 1. An FTP service was set up to make bird data available to the outside world (AH). We decided to have the data available there for two days, after that they are overwritten.
@@ -32,9 +32,10 @@ We reached the milestone of set up and testing this production pipeline. Pending
 1. **ACTION** A ticket has been made for the Swedish radar network to fix this issue, as it is more general than ENRAM alone (e.g., also the Numerical Weather Prediction community)
 1. **ACTION** store nominal time instead of time of receiving the data (GH)
 
-###2. Discussing / evaluating bird profile quality
+###2. Evaluation bird profile quality
 1. Two 2x 1 week of data was selected (1 week spring and 1 week autumn) as a test (CN/GH/LV). Only for three countries (SE, NL, FR) both radial velocity and reflectivity data was available, for which bird profiles could be extracted
-1. 2 weeks test case data was processed and visualised (LV/CN). We found that for many countries (meta)data was missing, and that radial velocity data was regularly folded (e.g. Denmark, Finland).
+1. 2 weeks test case data was processed and visualised (LV/CN). We found that for many countries (meta)data was missing, and that radial velocity data was regularly folded (e.g. Denmark, Finland). A list has been compiled that will be forwarded to the OPERA user group, such that our findings can be discussed during the next OPERA meeting (Sep 2016).
+
 
 ###3. Kullaberg validation campaign / other papers
 1. Cecilia provided an update of analyses so far. Correspondence between weather radar and tracking radar looks good, but weather radar suffers from a few short but intense rain contaminations.
