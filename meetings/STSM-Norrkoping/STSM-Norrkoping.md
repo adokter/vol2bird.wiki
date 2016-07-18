@@ -2,12 +2,12 @@
 
 From 11-16 October 2016 Adriaan Dokter (University of Amsterdam) and Hidde Leijnse (Royal Netherlands Meteorological Institute, KNMI) visited the Swedish Meteorological and Hydrological Institute (SMHI) in Norrköping, Sweden, for two short-term scientific missions (STSMs). The aim of the STSMs was to integrate the [bird algorithm](http://rsif.royalsocietypublishing.org/content/8/54/30) developed by Dokter et al. that produces VPBs (vertical profile of birds) into the BALTRAD toolbox. This integration is carried out in collaboration with BALTRAD developers of SMHI, in particular Dr. Günther Haase and Dr. Anders Henja. Integration of the algorithm into the BALTRAD toolbox allows straightforward generation of VPBs for all European radars delivering volume data to BALTRAD. A second aim was, after integration of the algorithm, to compile a case study dataset for as many radars and countries as possible.
 
-![Fig. 1. Swedish meteorological and hydrological institute (SMHI), Norrköping, Sweden](enram_smhi.jpeg)
+![Fig. 1. Swedish meteorological and hydrological institute (SMHI), Norrköping, Sweden](fig/enram_smhi.jpeg)
 *Fig. 1. Swedish meteorological and hydrological institute (SMHI), Norrköping, Sweden*
 
 Most effort was spent into realizing the first aim, which was a prerequisite for completing the aim of compiling a case study dataset. When applying for these STSMs the expectation was that the algorithm would have been tested and implemented on the BALTRAD server already by mid 2015. Refactoring of the code by the Netherlands eScience Centre however took more time than expected. A large part of this STSM was therefore spent on testing the new refactored code, and on adapting the code so that it can be implemented into the BALTRAD toolbox, which is currently the main bottleneck towards the goal of operationally producing bird profiles for all European radars. 
 
-![Fig. 2. OPERA, ODYSSEY and BALTRAD](enram-odyssey-baltrad.png)
+![Fig. 2. OPERA, ODYSSEY and BALTRAD](fig/enram-odyssey-baltrad.png)
 *Fig. 2. OPERA, ODYSSEY and BALTRAD*
 
 Figure 2 shows the current radar infrastructure we propose to use and develop within ENRAM. The bird algorithm is to be implemented in the BALTRAD toolbox. The BALTRAD server is to receive a copy of all volume data sent to the OPERA data centre. BALTRAD has a very flexible infrastructure for implementing operational algorithms acting on radar volume data, which makes implementation of the bird algorithm there feasible. BALTRAD is to produce the VPBs for all European radars. These VPB products are to be forwarded to KNMI and collected within the KNMI data centre.
@@ -28,7 +28,7 @@ We first identified a to-do list for this week:
 
 ## composite imagery
 
-![Fig. 3. Reflectivity composite for 2015-10-10 20:00 UTC](T_PABH21_C_EUOC_20151010200000.png)
+![Fig. 3. Reflectivity composite for 2015-10-10 20:00 UTC](fig/T_PABH21_C_EUOC_20151010200000.png)
 *Fig. 3. Reflectivity composite for 2015-10-10 20:00 UTC*
 
 Figure 3 shows the OPERA maximum-reflectivity composite for a night with a lot of bird migration across Europe. Several noteworthy features of the reflecitivity composite during this migration event were identified:
