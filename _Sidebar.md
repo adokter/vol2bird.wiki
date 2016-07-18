@@ -1,5 +1,5 @@
 * [vol2bird installation](vol2bird-installation)
-* meetings
+* ENRAM meetings
      - [Norrkoping Oct 2015](STSM-Norrkoping)
      - [Norrkoping Jul 2016](ENRAM-meeting-Norrkoping-july2016)
 
