@@ -5,7 +5,7 @@
 Participants:
 * AD = Adriaan Dokter
 * AH = Anders Henja
-* GU = Günther Haase
+* GH = Günther Haase
 * CN = Cecilia Nilsson
 * LV = Liesbeth Verlinden
 
@@ -20,10 +20,10 @@ We reached the milestone of set up and testing this production pipeline. Pending
 
 ###1. Setting up a production pipeline of bird profiles
 1. Bird algorithm (vol2bird) was installed both in the Baltrad system (nordic countries), as well to act on the OPERA data stream (these are two separate data streams at SMHI)
-1. A Python wrapper for vol2bird and python scripts was installed on the production server at SMHI to generate bird profiles for newly incoming radar data (AH, AD)
+1. A Python wrapper for vol2bird and python scripts were installed on the Baltrad server to generate bird profiles for newly incoming radar data (AH, AD)
 1. An FTP service was set up to make bird data available to the outside world (AH). We decided to have the data available there for two days, after that they are overwritten.
-1. We decided on a prototype service to grab the data from the SMHI FTP server. AD has set up a repository at [beehub](https://beehub.nl), and installed a script at a server at the university of Amsterdam to grab these data, and store them on beehub. The pipeline was tested for 3 days for a total of 100 radars as a proof of concept. The data stream has then be stopped, pending official OPERA permission to use the data. The pipeline will be continued to be tested for data from the Netherlands and Belgium, for which the permission is already obtained.
-1. A Baltrad node has been set up at the Swedish national supercomputing centre (NSC). At the NSC also the historical data of OPERA are archived. The bird algorithm has been installed on the node, such that archived data can be processed much more easily.
+1. We decided on a prototype service to grab the data from the BALTRAD FTP server. AD has set up a repository at [beehub](https://beehub.nl), and installed a script at a server at the university of Amsterdam to grab these data, and store them on beehub. The pipeline was tested for 3 days for a total of 100 radars as a proof of concept. The data stream has then be stopped, pending official OPERA permission to use the data. The pipeline will be continued to be tested for data from the Netherlands and Belgium, for which the permission is already obtained.
+1. The BALTRAD toolbox has been set up at the Swedish National Supercomputer Centre (NSC). At the NSC also the historical data of OPERA are archived. Using the python scripts (see item 1.2) archived data can be processed much more easily.
 1. A critical technical issue in the Baltrad system was identified, which causes OPERA data to be overwritten after entering SMHI. As a result, currently only for 3 countries complete data from OPERA has been properly stored.
 1. We discussed definition of nominal time in OPERA. There is unfortunately no convention in OPERA to define a nominal time. Most countries have this the start of the volume scan, except UK data, where it is a few minutes in the future. Currently the nominal time stored in the root `/what` attribute is the time at which the polar volume was created at Baltrad, i.e. the time of receiving the data, not the time of collecting the data. As a solution, AD added an option to vol2bird that reads start and end time attributes of all scans contained in the polar volume, and stores their extrema in the bird profile output.
 1. AD implemented dialiasing of radial winds by the method of Haase et al., as available in the Baltrad toolbox. We found that many countries still provide only aliased data (e.g. Denmark, Finland), therefore proper dealiasing is a critical feature needed for large-scale analyses.
