@@ -44,8 +44,8 @@ The vol2bird output format follows the [ODIM_H5 version 2.3](https://github.com/
 /dataset1/data1/what/quantity		"HGHT"			[String]	#Height [m] a.s.l
 /dataset1/data1/what/gain		1.0			[Double]	#Gain
 /dataset1/data1/what/offset		0.0			[Double]	#Offset
-/dataset1/data1/what/nodata		NaN			[Double]	#Nodata indicator
-/dataset1/data1/what/undetect		9999.0			[Double]	#Undetect indicator
+/dataset1/data1/what/nodata		-1000			[Double]	#Nodata indicator
+/dataset1/data1/what/undetect		-999			[Double]	#Undetect indicator
 /dataset1/data1/data			1x20 array		[Dataset]	#Dataset containing profile heights (coded as HGHT = offset + gain * value)
 
 ... --> only changing those variables that are different w.r.t. /dataset1/data1
