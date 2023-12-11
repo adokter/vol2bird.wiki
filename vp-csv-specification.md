@@ -1,1 +1,1 @@
-tbd
+See https://aloftdata.eu/vpts-csv/
